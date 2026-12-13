@@ -14,3 +14,5 @@ try:
     print(f"{is_int(n1)} * {is_int(n2)} = {is_int(n1 * n2)}")
 except ValueError:
     print("Invalid input")
+except ZeroDivisionError:
+    print("cannot divide by zero")
