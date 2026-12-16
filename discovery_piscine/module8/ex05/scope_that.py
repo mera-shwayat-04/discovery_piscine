@@ -2,7 +2,7 @@
 
 def add_one(n: int):
     n += 1
-
+    
 if __name__ == "__main__":
     number = 4
     print(number)
