@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Indie Spark: How a Shoestring Studio Ignited a Gaming Frenzy</p>
+            <br>
+            <p>A tiny team of developers launched a game on a shoestring budget, yet it surged through the noise to capture the attention of gamers worldwide. In an industry dominated by blockbuster budgets, the title’s rapid ascent proves that raw creativity can still outshine polished marketing.</p>
+            <br>
+            <p>The studio, composed of a handful of passionate creators, relied on a modest development cycle and a clear vision rather than lavish production values. By focusing on tight, responsive gameplay and a distinct artistic voice, they crafted an experience that felt fresh and inviting, drawing players in with substance over spectacle.</p>
+            <br>
+            <p>Word of mouth spread quickly through streaming platforms and community forums, where players praised the game’s originality and the sense of genuine engagement it offered. Critics noted that the title’s design choices—lean mechanics, thoughtful level design, and an earnest narrative—filled a gap left by many high‑budget releases that prioritize flash over depth.</p>
+            <br>
+            <p>Industry observers are now re‑examining the assumption that only deep pockets guarantee success, citing this indie triumph as a reminder that innovation and player connection remain the heart of gaming. As the studio continues to iterate based on community feedback, the momentum shows no sign of fading.</p>
+            <br>
+            <p>“Seeing our little project resonate with so many people is a reminder that passion and clever design can still cut through the noise,” said an unnamed member of the studio team.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Indie Miracle: How a Shoestring Studio Accidentally Made a Game</p>
+            <br>
+            <p>A tiny independent studio, armed with a limited budget and a development team that could comfortably fit into a single coffee shop, released a game that managed to attract actual players. The gaming community, apparently bored with the usual corporate fireworks, took notice.</p>
+            <br>
+            <p>The studio, which deliberately kept its staff count low enough to avoid any need for a HR department, launched the title without the fanfare of a multi‑million‑dollar marketing campaign. Resources were scarce, but the decision to ship was made with the same confidence as a toddler stepping off a curb.</p>
+            <br>
+            <p>Within days, the game’s modest download numbers swelled into a phenomenon that forced forums, subreddits, and the occasional disgruntled reviewer to acknowledge its existence. The sudden surge of attention proved that even a product born of thrift can generate the kind of buzz normally reserved for blockbuster releases.</p>
+            <br>
+            <p>The episode now serves as a case study in how creativity, originality, and genuine player engagement can occasionally outweigh the allure of a massive budget. It suggests that, contrary to popular belief, a polished press kit is not the sole prerequisite for popularity.</p>
+            <br>
+            <p>"We were just trying to finish the game before we ran out of coffee, but apparently people liked it," said an unnamed member of the studio team.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
